@@ -34,6 +34,7 @@ export function useReveal(delay = 0) {
 export function useTypewriter(phrases) {
   const [text, setText] = useState('')
   useEffect(() => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { setText(phrases[0]); return }
     let i = 0, j = 0, d = 0, id
     const tick = () => {
       const s = phrases[i]

@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react'
 import { NAV, THEMES } from './data'
 import { blip, useActive } from './hooks'
-import Start from './components/Start'
 import Hud from './components/Hud'
 import Hero from './components/Hero'
 import { Contato, Fases, Ficha, Historico, Skills, Sobre } from './components/Sections'
@@ -30,10 +29,10 @@ export default function App() {
   return (
     <>
       <svg width="0" height="0" style={{ position: 'absolute' }}><symbol id="h" viewBox="0 0 7 6"><path shapeRendering="crispEdges" d="M1 0h2v1H1zM4 0h2v1H4zM0 1h7v2H0zM1 3h5v1H1zM2 4h3v1H2zM3 5h1v1H3z" /></symbol></svg>
-      <Start />
+      <a className="skip-link" href="#conteudo">Pular para o conteúdo</a>
       <Hud coins={coins} onCoin={() => { setCoins((c) => c + 1); blip(988) }} themeName={THEMES[ti][1]} onTheme={() => { setTi((i) => (i + 1) % THEMES.length); blip(660) }} active={active} />
       <Hero />
-      <main><Sobre /><Ficha /><Skills /><Historico /><Fases /><Contato /></main>
+      <main id="conteudo" tabIndex="-1"><Sobre /><Ficha /><Skills /><Historico /><Fases /><Contato /></main>
       <footer><b>LUCAS AMARAL</b><br />Feito em pixels, com café e um cachorro. © 2026</footer>
     </>
   )

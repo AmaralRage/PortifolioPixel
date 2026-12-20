@@ -2,7 +2,7 @@
 
 <div align="center">
   <img src="docs/images/hero.png" alt="Tela inicial do Portfólio Pixel, com Lucas e seu cachorro em pixel art" width="100%">
-  <h2>Lucas Amaral · Desenvolvedor Full Stack</h2>
+  <h2>Lucas Amaral · Desenvolvedor Front-end Júnior</h2>
   <p>Uma jornada profissional apresentada como um jogo retrô: cada habilidade, projeto e experiência é uma nova fase.</p>
 </div>
 
@@ -10,7 +10,7 @@
 
 O Portfólio Pixel transforma minha trajetória em uma aventura inspirada nos jogos 2D clássicos. A interface combina pixel art, cores de arcade e elementos de RPG para apresentar quem sou, o que faço e os projetos que venho desenvolvendo.
 
-Mais do que uma página de apresentação, é uma experiência interativa: o jogador pode explorar as seções, trocar o tema visual, ganhar moedas e conversar com os personagens da cena.
+Mais do que uma página de apresentação, é uma experiência interativa: o jogador pode explorar as seções, trocar o tema visual, ganhar moedas e conversar com os personagens da cena. O conteúdo profissional permanece acessível sem precisar passar por uma tela de início.
 
 ## ✨ Dentro do jogo
 
@@ -19,6 +19,7 @@ Mais do que uma página de apresentação, é uma experiência interativa: o jog
 - **HUD de jogo:** navegação entre fases, barra de progresso e contador de moedas interativo.
 - **Ficha do jogador:** conheça minha formação, atributos e habilidades.
 - **Missões e conquistas:** veja experiências profissionais e projetos apresentados como fases.
+- **Níveis de skills:** as barras são uma autoavaliação e devem ser lidas junto com os projetos e a experiência descritos no portfólio.
 - **Efeitos retrô:** animações, parallax e pequenos sons inspirados em jogos clássicos.
 
 ## 📸 Capturas de tela

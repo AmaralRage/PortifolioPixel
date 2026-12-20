@@ -1,5 +1,5 @@
 export const NAV = [['sobre', 'SOBRE'], ['ficha', 'FICHA'], ['skills', 'SKILLS'], ['historico', 'HISTÓRICO'], ['fases', 'FASES'], ['contato', 'CONTATO']]
-export const PHRASES = ['Desenvolvedor Full Stack júnior', 'React, Node.js e PHP', 'Formando em ADS em dez/2026']
+export const PHRASES = ['Desenvolvedor Front-end júnior', 'React e JavaScript', 'Formando em ADS em dez/2026']
 export const THEMES = [['', 'PÔR DO SOL'], ['noite', 'NOITE'], ['neon', 'NEON']]
 
 export const FICHA = [
@@ -20,7 +20,7 @@ export const JOBS = [
     'Desenvolvi e mantive sistemas web dinâmicos em PHP, JavaScript e SQL Server, com foco em desempenho, segurança e experiência do usuário.',
     'Criei procedures e consultas otimizadas, e cuidei da melhoria contínua da arquitetura de dados.',
     'Construí em equipe um sistema de login para o SAMU, com JavaScript, Node.js e SQL Server e autenticação segura.'] },
-  { title: 'BRISA', date: 'FEV 2024 – AGO 2024', items: [
+  { title: 'BRISA', date: 'FEV 2024 – AGO 2024', concurrent: true, items: [
     'Desenvolvi e mantive o módulo de contratação: integração com banco de dados, interfaces dinâmicas e versionamento de código.',
     'Contribuí para automatizar processos internos e ganhar eficiência na plataforma.',
     'Integrei e manipulei dados em SQL Server com PHP, pensando em desempenho e segurança.'] },
@@ -32,9 +32,9 @@ export const JOBS = [
 export const BADGES = [['LOGIN DO SAMU'], ['PROCEDURES SQL'], ['MÓDULO DE CONTRATAÇÃO'], ['TÉCNICO EM INFORMÁTICA'], ['DIPLOMA · DEZ 2026', true]]
 
 export const PROJECTS = [
-  { tag: 'FASE 1-1', title: 'NutriLeve', text: 'App de emagrecimento que conta calorias por foto e guarda dieta e histórico.', chips: ['APP', 'IA', 'SAÚDE'] },
-  { tag: 'FASE 2-1', title: 'PBH', text: 'Aplicativo mobile feito em Flutter, com troféus e conquistas dentro do app.', chips: ['FLUTTER', 'MOBILE'] },
-  { tag: 'FASE 3-1', title: 'Maná Burger', text: 'Projeto de extensão da faculdade: site e fluxo de pedidos de uma hamburgueria.', chips: ['REACT', 'UX', 'PEX'] },
+  { tag: 'FASE 1-1', title: 'NutriLeve', text: 'App de emagrecimento que conta calorias por foto e guarda dieta e histórico.', chips: ['APP', 'IA', 'SAÚDE'], repo: 'https://github.com/AmaralRage?tab=repositories' },
+  { tag: 'FASE 2-1', title: 'PBH', text: 'Aplicativo mobile feito em Flutter, com troféus e conquistas dentro do app.', chips: ['FLUTTER', 'MOBILE'], repo: 'https://github.com/AmaralRage?tab=repositories' },
+  { tag: 'FASE 3-1', title: 'Maná Burger', text: 'Projeto de extensão da faculdade: site e fluxo de pedidos de uma hamburgueria.', chips: ['REACT', 'UX', 'PEX'], repo: 'https://github.com/AmaralRage?tab=repositories' },
   { tag: 'BOSS', title: 'Seu projeto aqui', text: 'A próxima fase está aberta. Bora desenhar o mapa juntos?', chips: ['VOCÊ + EU'], boss: true },
 ]
 

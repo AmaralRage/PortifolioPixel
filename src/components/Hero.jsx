@@ -12,8 +12,8 @@ export default function Hero() {
       <div className="hero">
         <div>
           <h1>MISSÃO<br />INICIADA!</h1>
-          <p className="sub">Oi, eu sou o Lucas.<br /><span>{typed}</span><span className="cur" /></p>
-          <div className="bubble">Eu construo sites e sistemas<br />do banco de dados à tela.</div>
+          <p className="sub">Oi, eu sou o Lucas.<br /><span aria-hidden="true">{typed}</span><span className="cur" aria-hidden="true" /><span className="sr-only">Desenvolvedor Front-end júnior. React e JavaScript. Formando em ADS em dezembro de 2026.</span></p>
+          <div className="bubble">Eu construo interfaces<br />claras e responsivas.</div>
           <div className="btns"><a className="btn" href="#fases">VER FASES</a><a className="btn alt" href="#contato">CHAMAR P2</a></div>
         </div>
         <Scene />

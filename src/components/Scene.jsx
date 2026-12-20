@@ -24,7 +24,8 @@ export default function Scene() {
   }
 
   return (
-    <div className="scene" ref={ref} role="img" aria-label="Pixel art do Lucas de jaqueta laranja com seu cachorro marrom">
+    <div className="scene" ref={ref} role="group" aria-label="Cena interativa em pixel art">
+      <div aria-hidden="true">
       <div className="ly" data-d="-16" style={{ right: '3%', top: 0, width: '20%', left: 'auto', bottom: 'auto' }}>
         <div className="fl">
           <svg viewBox="0 0 9 9" width="100%" shapeRendering="crispEdges" style={{ filter: 'drop-shadow(3px 3px 0 #000)' }}>
@@ -39,9 +40,10 @@ export default function Scene() {
       <div className="ly" data-d="-12" style={{ right: 0, top: '32%', left: 'auto', bottom: 'auto' }}><span className="chip fl" style={{ animationDelay: '-2.2s' }}>NODE.JS</span></div>
       <div className="ly" data-d="7"><img className="char" src={char} alt="" width="362" height="426" /></div>
       <div className="ground">NÍVEL 3-1</div>
+      </div>
       <button className="hit me" aria-label="Cumprimentar o Lucas" style={{ left: '8%', top: '6%', width: '46%', height: '82%' }} onClick={(e) => say('me', e)} />
       <button className="hit dog" aria-label="Fazer carinho no cachorro" style={{ left: '54%', top: '54%', width: '40%', height: '38%' }} onClick={(e) => say('dog', e)} />
-      {pops.map((p) => <span key={p.id} className="pop" style={{ left: p.x, top: p.y }}>{p.text}</span>)}
+      {pops.map((p) => <span key={p.id} className="pop" role="status" style={{ left: p.x, top: p.y }}>{p.text}</span>)}
     </div>
   )
 }
