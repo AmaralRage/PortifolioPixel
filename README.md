@@ -1,56 +1,57 @@
-# Portfólio Pixel · Lucas Amaral
+# 🎮 PORTFÓLIO PIXEL
 
-Um portfólio pessoal com visual inspirado em jogos 2D e pixel art. Feito para apresentar minha trajetória como desenvolvedor, minhas habilidades e projetos de um jeito leve e interativo.
+<div align="center">
+  <img src="docs/images/hero.png" alt="Tela inicial do Portfólio Pixel, com Lucas e seu cachorro em pixel art" width="100%">
+  <h2>Lucas Amaral · Desenvolvedor Full Stack</h2>
+  <p>Uma jornada profissional apresentada como um jogo retrô: cada habilidade, projeto e experiência é uma nova fase.</p>
+</div>
 
-## Uma experiência em estilo retrô
+## 🕹️ A missão
 
-Explore o portfólio como se estivesse avançando por um jogo:
+O Portfólio Pixel transforma minha trajetória em uma aventura inspirada nos jogos 2D clássicos. A interface combina pixel art, cores de arcade e elementos de RPG para apresentar quem sou, o que faço e os projetos que venho desenvolvendo.
 
-- Conheça um pouco sobre mim, minha formação e experiência profissional.
-- Veja minhas habilidades e projetos em fases e fichas de personagem.
-- Interaja com a cena em pixel art: clique no Lucas ou no cachorro para descobrir suas falas.
-- Troque entre os temas pôr do sol, noite e neon. A escolha fica salva no navegador.
-- Navegue pelas seções pelo menu fixo e acompanhe seu progresso pela página.
-- Encontre meus canais de contato no fim da jornada.
+Mais do que uma página de apresentação, é uma experiência interativa: o jogador pode explorar as seções, trocar o tema visual, ganhar moedas e conversar com os personagens da cena.
 
-## Tecnologias
+## ✨ Dentro do jogo
 
-- React
-- Vite
-- JavaScript e CSS
-- GitHub Actions para publicação no GitHub Pages
+- **Personagem e parceiro:** clique no Lucas ou no cachorro para ouvir suas falas.
+- **Temas selecionáveis:** escolha entre Pôr do Sol, Noite e Neon; a preferência fica salva no navegador.
+- **HUD de jogo:** navegação entre fases, barra de progresso e contador de moedas interativo.
+- **Ficha do jogador:** conheça minha formação, atributos e habilidades.
+- **Missões e conquistas:** veja experiências profissionais e projetos apresentados como fases.
+- **Efeitos retrô:** animações, parallax e pequenos sons inspirados em jogos clássicos.
 
-## Executar localmente
+## 📸 Capturas de tela
 
-Você precisa ter o Node.js instalado. Depois, na pasta do projeto:
+<p align="center">
+  <img src="docs/images/skills.png" alt="Habilidades apresentadas como barras de experiência em um jogo" width="49%">
+  <img src="docs/images/projetos.png" alt="Projetos apresentados como fases de um jogo" width="49%">
+</p>
 
-```bash
-npm ci
-npm run dev
-```
+## 🎨 Direção de arte
 
-O Vite vai mostrar no terminal o endereço local para abrir no navegador. Para gerar e conferir a versão de produção:
+O visual foi pensado para lembrar um jogo de aventura em pixel art: interface de arcade, barras de XP, cards como fases e uma paleta que muda conforme o tema escolhido.
 
-```bash
-npm run build
-npm run preview
-```
-
-## Estrutura do projeto
-
-| Caminho | Conteúdo |
+| Elemento | Conceito |
 | --- | --- |
-| `src/data.js` | Textos, habilidades, experiências, projetos, temas e navegação |
-| `src/components/` | Componentes da interface e das seções do portfólio |
-| `src/hooks.js` | Efeitos reutilizáveis, como animações e interações |
-| `src/styles.css` | Estilos, temas, layout responsivo e animações |
-| `src/assets/` | Imagens em pixel art usadas na página |
-| `.github/workflows/deploy.yml` | Build e publicação automatizada |
+| **Press Start 2P** | Títulos, botões e elementos da interface com estilo arcade |
+| **VT323** | Textos e diálogos com aparência de terminal retrô |
+| **Pôr do Sol · Noite · Neon** | Temas de cores para mudar o clima da aventura |
+| **Lucas e seu cachorro** | Personagens em pixel art que dão vida à página |
 
-## Publicação
+## 🧩 Fases do portfólio
 
-O projeto já tem um workflow para publicar no GitHub Pages. No repositório, configure **Settings → Pages → Build and deployment → Source: GitHub Actions**. Depois disso, cada atualização enviada à branch `main` inicia o build e a publicação automaticamente.
+**Objetivo · Ficha · Skills · Histórico · Fases · Contato**
+
+Cada seção conta uma parte da jornada: da formação e experiência profissional aos projetos **NutriLeve**, **PBH** e **Maná Burger**. A última fase fica aberta para a próxima missão — talvez a sua.
+
+## ⚙️ Nos bastidores
+
+Construído com **React**, **Vite**, JavaScript e CSS. O projeto inclui animações responsivas, suporte à preferência por movimento reduzido e publicação automatizada via GitHub Actions.
 
 ---
 
-Feito por **Lucas Amaral** com React, pixels e um cachorro como parceiro de missão.
+<div align="center">
+  <strong>CONTINUE · FOCO · DISCIPLINA · CORAGEM</strong><br>
+  Feito por <a href="https://github.com/AmaralRage">Lucas Amaral</a> com pixels e um cachorro como parceiro de missão.
+</div>
